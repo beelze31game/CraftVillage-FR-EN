@@ -3,3 +3,6 @@ Site statique Minecraft Java en français. Décompressez le ZIP, puis importez i
 
 ## Échanges
 Vue latérale Échanges : catalogue indicatif Java 1.21 sans rééquilibrage expérimental, prix de base et livres enchantés. Les versions récentes peuvent différer.
+
+
+FR/EN : sélecteur dans la navigation, préférence locale. Icônes emoji intégrées sans téléchargement. / Language switch in sidebar; local preference; built-in emoji icons.
